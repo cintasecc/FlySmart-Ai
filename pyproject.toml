@@ -1,0 +1,15 @@
+[project]
+name = "FlySmart-AI"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Lia", email = "sasmithaauliahramadhani@gmail.com"},
+]
+dependencies = ["pandas>=3.1.2", "numpy>=2.5.5", "scikit-learn>=1.10.0", "matplotlib>=3.11.2", "seaborn>=0.13.2", "joblib>=1.6.0", "streamlit>=1.68.0", "ipykernel>=7.4.0"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
